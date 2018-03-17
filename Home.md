@@ -51,4 +51,5 @@
 |                               | --out-file             | mainargs.2        | [#53](https://github.com/sa7mon/S3Scanner/issues/53)|
 |                               | --list                 | mainargs.3        |[#53](https://github.com/sa7mon/S3Scanner/issues/53) |
 |                               | --dump                 | mainargs.4        |[#53](https://github.com/sa7mon/S3Scanner/issues/53)|
+|                               | --version              | mainargs.5        | |
 
