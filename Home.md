@@ -26,9 +26,8 @@
 |                               |   Output matches reality   |  checkAwsCreds.1  |                 test_checkAwsCreds()                 |
 |       **checkBucket()**       |                            |                   |                                                      |
 |                               |         bucket name        |   checkBucket.1   |                          #11                         |
-|                               |         domain name        |   checkBucket.2   |                          #11                         |
-|                               |         full s3 url        |   checkBucket.3   |                          #11                         |
-|                               |        bucket:region       |   checkBucket.4   |                          #11                         |
+|                               |         full s3 url        |   checkBucket.2   |                          #11                         |
+|                               |        bucket:region       |   checkBucket.3   |                          #11                         |
 |     **checkBucketName()**     |                            |                   |                                                      |
 |                               |        Under length        | checkBucketName.1 |                test_checkBucketName()                |
 |                               |         Over length        | checkBucketName.2 |                test_checkBucketName()                |
