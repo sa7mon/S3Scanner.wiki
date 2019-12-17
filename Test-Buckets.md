@@ -17,6 +17,47 @@
 		<td>WRITE_ACP</td>
 		<td>FULL_CONTROL</td>
 	</tr>
+        <tr>
+		<td>s3scanner-auth</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>X</td>
+	</tr>
+        <tr>
+		<td>s3scanner-auth-read</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>X</td>
+	</tr>
+        <tr>
+		<td>s3scanner-auth-read-acl</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>X</td>
+	</tr>
+        <tr>
+		<td>s3scanner-bucketsize</td>
+		<td>X</td>
+	</tr>
+        <tr>
+		<td>s3scanner-empty</td>
+		<td>X</td>
+	</tr>
+        <tr>
+		<td>s3scanner-long</td>
+		<td>X</td>
+	</tr>
 	<tr>
 		<td>s3scanner-private</td>
 	</tr>
