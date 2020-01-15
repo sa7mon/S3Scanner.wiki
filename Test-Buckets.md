@@ -61,4 +61,10 @@
 	<tr>
 		<td>s3scanner-private</td>
 	</tr>
+        <tr>
+			<td>s3scanner-all-readacp</td>
+			<td></td>
+			<td></td>
+			<td>X</td>
+        </tr>
 </table>
