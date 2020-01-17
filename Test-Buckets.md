@@ -67,4 +67,10 @@
 			<td></td>
 			<td>X</td>
         </tr>
+        <tr>
+               <td>s3scanner-all-read-readacl</td>
+               <td>X</td>
+               <td></td>
+               <td>X</td>
+        </tr>
 </table>
