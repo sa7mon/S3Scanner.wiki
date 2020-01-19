@@ -46,20 +46,57 @@
 		<td></td>
 		<td>X</td>
 	</tr>
-        <tr>
+	<tr>
 		<td>s3scanner-bucketsize</td>
 		<td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
-        <tr>
+    <tr>
 		<td>s3scanner-empty</td>
 		<td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
-        <tr>
+	<tr>
 		<td>s3scanner-long</td>
 		<td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>s3scanner-private</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
         <tr>
 			<td>s3scanner-all-readacp</td>
@@ -73,4 +110,17 @@
                <td></td>
                <td>X</td>
         </tr>
+	<tr>
+		<td>danger_bucket_1</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>X</td>
+		<td></td>
+		<td>X</td>
+		<td></td>
+	</tr>
 </table>
