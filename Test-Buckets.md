@@ -25,6 +25,10 @@
 		<td></td>
 		<td></td>
 		<td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
         <tr>
 		<td>s3scanner-auth-read</td>
@@ -34,6 +38,10 @@
 		<td></td>
 		<td></td>
 		<td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
         <tr>
 		<td>s3scanner-auth-read-acl</td>
@@ -45,6 +53,8 @@
 		<td></td>
 		<td></td>
 		<td>X</td>
+		<td></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>s3scanner-bucketsize</td>
@@ -103,12 +113,26 @@
 			<td></td>
 			<td></td>
 			<td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
         </tr>
         <tr>
                <td>s3scanner-all-read-readacl</td>
                <td>X</td>
                <td></td>
                <td>X</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
         </tr>
 	<tr>
 		<td>danger_bucket_1</td>
