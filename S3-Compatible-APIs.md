@@ -58,5 +58,6 @@
 | [SwiftStack](https://www.swiftstack.com/solutions/backup-and-recovery)                                                   |       |
 | [Tencent Cloud Object Storage](https://intl.cloud.tencent.com/product/cos)                                               |       |
 | [ThinkOn Canada S3 Cloud Storage](http://www.thinkon.com)                                                                |       |
+| TrueNAS Core                                                                                                             |       |
 | [vCloud® Air™](http://vcloud.vmware.com/)                                                                                |       |
 | [XSKY Object Storage (XEOS and XEDP)](https://www.xsky.com/en/)                                                          |       |
