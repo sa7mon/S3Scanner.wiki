@@ -2,6 +2,7 @@
 
 | Service                                                                                                                  | Status | Notes |
 |--------------------------------------------------------------------------------------------------------------------------|:------:|-------|
+| [CenturyLink (Lumen) Cloud Computing](http://www.ctl.io)                                                                 |  ✅    | `S3Scanner --endpoint-url https://useast.os.ctl.io scan --bucket my-bucket`
 | [Digital Ocean Spaces](https://www.digitalocean.com/products/spaces/)                                                    | ✅  | `S3Scanner --endpoint-url https://sfo2.digitaloceanspaces.com scan --bucket my-bucket`
 | [Dreamhost Objects](https://www.dreamhost.com/cloud/storage/) | ✅ | `S3Scanner --endpoint-url https://objects.dreamhost.com --endpoint-address-style vhost --insecure scan --bucket my-bucket`
 | [Linode Object Storage](https://www.linode.com/products/object-storage/) | ✅ | `S3Scanner --endpoint-url https://eu-central-1.linodeobjects.com --endpoint-address-style vhost scan --bucket my-bucket`|
@@ -18,7 +19,6 @@
 | Backblaze B2                                                                                                             |       |
 | [Basho Technologies Riak CS](http://basho.com/riak-cloud-storage/)                                                       |       |
 | [BriteSky Cloud Storage](http://www.britesky.ca/managed-cloud-services/off-site-cloud-backup/)                           |       |
-| [CenturyLink](http://www.ctl.io)                                                                                         |       |
 | Ceph with RADOS gateway                                                                                                  |       |
 | [Cloudian](http://www.cloudian.com/colt-cloud-storage-service-en.htm)                                                    |       |
 | Cloudian HyperStore                                                                                                      |       |
