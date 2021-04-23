@@ -5,6 +5,7 @@
 | [CenturyLink (Lumen) Cloud Computing](http://www.ctl.io)                                                                 |  ✅    | `S3Scanner --endpoint-url https://useast.os.ctl.io scan --bucket my-bucket`
 | [Digital Ocean Spaces](https://www.digitalocean.com/products/spaces/)                                                    | ✅  | `S3Scanner --endpoint-url https://sfo2.digitaloceanspaces.com scan --bucket my-bucket`
 | [Dreamhost Objects](https://www.dreamhost.com/cloud/storage/) | ✅ | `S3Scanner --endpoint-url https://objects.dreamhost.com --endpoint-address-style vhost --insecure scan --bucket my-bucket`
+| [Google Cloud Storage Buckets](https://cloud.google.com/storage/docs/request-endpoints#xml-api) | ✅ | `python3 -m S3Scanner --endpoint-url https://storage.googleapis.com scan --bucket my-bucket`
 | [Linode Object Storage](https://www.linode.com/products/object-storage/) | ✅ | `S3Scanner --endpoint-url https://eu-central-1.linodeobjects.com --endpoint-address-style vhost scan --bucket my-bucket`|
 | [Scaleway Object Storage](https://www.scaleway.com/en/object-storage/) | ✅ | `S3Scanner --endpoint-url https://s3.nl-ams.scw.cloud scan --bucket my-bucket`
 | [Wasabi S3-compatible Cloud Storage](https://wasabi.com/s3-compatible-cloud-storage/) | ✅ | `S3Scanner --endpoint-url http://s3.wasabisys.com/ --insecure scan --bucket my-bucket`
@@ -13,9 +14,7 @@
 
 | Service                                                                                                                  | Notes |
 |--------------------------------------------------------------------------------------------------------------------------|-------|
-| [Amplidata](http://www.amplidata.com/)                                                                                   |       |
 | Apache CloudStack                                                                                                        |       |
-| [Aquari Storage](http://www.aquaristorage.com/products/)                                                                 |       |
 | Backblaze B2                                                                                                             |       |
 | [Basho Technologies Riak CS](http://basho.com/riak-cloud-storage/)                                                       |       |
 | [BriteSky Cloud Storage](http://www.britesky.ca/managed-cloud-services/off-site-cloud-backup/)                           |       |
@@ -34,7 +33,6 @@
 | [Huawei Cloud OBS (Object Storage Service)](http://www.hwclouds.com/product/obs.html)                                    |       |
 | [Huawei UDS Massive Storage System](http://www.huawei.com/en/storage/massive-storage/fusionstorage)                      |       |
 | [IBM Cloud Object Storage](https://www.ibm.com/cloud-computing/products/storage/object-storage/)                         |       |
-| [Leonovus](https://www.leonovus.com)                                                                                     |       |
 | Minio                                                                                                                    |       |
 | [NEC Cloud IaaS](http://jpn.nec.com/cloud/service/platform_service/iaas.html)                                            |       |
 | NetApp StorageGRID                                                                                                       |       |
