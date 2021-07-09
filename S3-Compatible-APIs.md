@@ -5,7 +5,7 @@
 | [CenturyLink (Lumen) Cloud Computing](http://www.ctl.io)                                                                 |  ✅    | `S3Scanner --endpoint-url https://useast.os.ctl.io scan --bucket my-bucket`
 | [Digital Ocean Spaces](https://www.digitalocean.com/products/spaces/)                                                    | ✅  | `S3Scanner --endpoint-url https://sfo2.digitaloceanspaces.com scan --bucket my-bucket`
 | [Dreamhost Objects](https://www.dreamhost.com/cloud/storage/) | ✅ | `S3Scanner --endpoint-url https://objects.dreamhost.com --endpoint-address-style vhost --insecure scan --bucket my-bucket`
-| [Google Cloud Storage Buckets](https://cloud.google.com/storage/docs/request-endpoints#xml-api) | ✅ | `python3 -m S3Scanner --endpoint-url https://storage.googleapis.com scan --bucket my-bucket`
+| [Google Cloud Storage Buckets](https://cloud.google.com/storage/docs/request-endpoints#xml-api) | ✅ | `s3scanner --endpoint-url https://storage.googleapis.com scan --bucket my-bucket`
 | [IBM Cloud Object Storage](https://cloud.ibm.com/docs/cloud-object-storage/api-reference?topic=cloud-object-storage-compatibility-api-bucket-operations) | ✅ | `S3Scanner --endpoint-url https://s3.us-east.cloud-object-storage.appdomain.cloud scan --bucket public`
 | [Linode Object Storage](https://www.linode.com/products/object-storage/) | ✅ | `S3Scanner --endpoint-url https://eu-central-1.linodeobjects.com --endpoint-address-style vhost scan --bucket my-bucket`|
 | [Scaleway Object Storage](https://www.scaleway.com/en/object-storage/) | ✅ | `S3Scanner --endpoint-url https://s3.nl-ams.scw.cloud scan --bucket my-bucket`
