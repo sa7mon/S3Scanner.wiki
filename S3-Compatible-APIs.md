@@ -55,6 +55,7 @@
 | Riak CS                                                                                                                  |       |
 | RSTOR Space                                                                                                              |       |
 | [Scality RING](http://www.scality.com/suse-enterprise-storage/)                                                          |       |
+| [Storj DCS Object Storage](https://docs.storj.io/dcs/getting-started/gateway-mt)                                         | May require credentials to scan |
 | [SwiftStack](https://www.swiftstack.com/solutions/backup-and-recovery)                                                   |       |
 | [Tencent Cloud Object Storage](https://intl.cloud.tencent.com/product/cos)                                               |       |
 | [ThinkOn Canada S3 Cloud Storage](http://www.thinkon.com)                                                                |       |
