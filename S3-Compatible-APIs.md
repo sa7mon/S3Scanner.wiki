@@ -22,6 +22,7 @@
 | [Basho Technologies Riak CS](http://basho.com/riak-cloud-storage/)                                                       |       |
 | [BriteSky Cloud Storage](http://www.britesky.ca/managed-cloud-services/off-site-cloud-backup/)                           |       |
 | Ceph with RADOS gateway                                                                                                  |       |
+| Cloudflare R2                                                                               | Not yet available as of 2021-10-18 |
 | [Cloudian](http://www.cloudian.com/colt-cloud-storage-service-en.htm)                                                    |       |
 | Cloudian HyperStore                                                                                                      |       |
 | Connectria's Cloud Storage                                                                                               |       |
