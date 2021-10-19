@@ -46,7 +46,7 @@
 | OpenIO                                                                                                                   |       |
 | Openstack Swift                                                                                                          |       |
 | Oracle Cloud                                                                                                             |       |
-| OwnCloud                                                                                                                 |       |
+| OwnCloud                                                                                                                 |Find a hosted instance for testing      |
 | [Peak 10 Object Storage](http://www.peak10.com/products-services/cloud-services/object-storage/)                         |       |
 | [Pure Storage – FlashBlade](https://www.purestorage.com/products/flashblade.html)                                        |       |
 | [Pure Storage – ObjectEngine](https://www.purestorage.com/products/objectengine.html)                                    |       |
