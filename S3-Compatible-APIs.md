@@ -1,14 +1,14 @@
 ## Tested APIs
 
-| Service                                                                                                                  | Status | Notes |
-|--------------------------------------------------------------------------------------------------------------------------|:------:|-------|
+| Service                                                                                               | Status | Notes | Endpoints |
+|-------------------------------------------------------------------------------------------------------|:------:|-------|-----------|
 | [CenturyLink (Lumen) Cloud Computing](http://www.ctl.io)                                                                 |  ✅    | `S3Scanner --endpoint-url https://useast.os.ctl.io scan --bucket my-bucket`
 | [Digital Ocean Spaces](https://www.digitalocean.com/products/spaces/)                                                    | ✅  | `S3Scanner --endpoint-url https://sfo2.digitaloceanspaces.com scan --bucket my-bucket`
 | [Dreamhost Objects](https://www.dreamhost.com/cloud/storage/) | ✅ | `S3Scanner --endpoint-url https://objects.dreamhost.com --endpoint-address-style vhost --insecure scan --bucket my-bucket`
 | [Google Cloud Storage Buckets](https://cloud.google.com/storage/docs/request-endpoints#xml-api) | ✅ | `s3scanner --endpoint-url https://storage.googleapis.com scan --bucket my-bucket`
 | [IBM Cloud Object Storage](https://cloud.ibm.com/docs/cloud-object-storage/api-reference?topic=cloud-object-storage-compatibility-api-bucket-operations) | ✅ | `S3Scanner --endpoint-url https://s3.us-east.cloud-object-storage.appdomain.cloud scan --bucket public`
 | [Linode Object Storage](https://www.linode.com/products/object-storage/) | ✅ | `S3Scanner --endpoint-url https://eu-central-1.linodeobjects.com --endpoint-address-style vhost scan --bucket my-bucket`|
-| [Scaleway Object Storage](https://www.scaleway.com/en/object-storage/) | ✅ | `S3Scanner --endpoint-url https://s3.nl-ams.scw.cloud scan --bucket my-bucket`
+| [Scaleway Object Storage](https://www.scaleway.com/en/object-storage/) | ✅ | `S3Scanner --endpoint-url https://s3.nl-ams.scw.cloud scan --bucket my-bucket` | <ul><li>s3.nl-ams.scw.cloud</li><li>s3.pl-waw.scw.cloud</li><li>s3.fr-par.scw.cloud</li></ul>
 | [Vultr](https://www.vultr.com/docs/vultr-object-storage) | ✅ | `S3Scanner --endpoint-url https://ewr1.vultrobjects.com scan --bucket my-bucket`
 | [Wasabi S3-compatible Cloud Storage](https://wasabi.com/s3-compatible-cloud-storage/) | ✅ | `S3Scanner --endpoint-url http://s3.wasabisys.com/ --insecure scan --bucket my-bucket`
 | [Alibaba Cloud Object Storage](https://intl.cloud.tencent.com/document/product/436/6224#sample) | ❌ | URL format is `<BucketName-APPID>.cos.accelerate.myqcloud.com`. Throws exception when trying to get ACL | 
