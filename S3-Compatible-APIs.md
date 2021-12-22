@@ -38,7 +38,7 @@
 | [Huawei Cloud OBS (Object Storage Service)](http://www.hwclouds.com/product/obs.html)                                    |       |
 | [Huawei UDS Massive Storage System](http://www.huawei.com/en/storage/massive-storage/fusionstorage)                      |       |
 | [IBM Cloud Object Storage](https://www.ibm.com/cloud-computing/products/storage/object-storage/)                         |       |
-| Minio                                                                                                                    |       |
+| Minio                                                                                                                    | Might use [certificates](https://blog.min.io/certificate-based-authentication-with-s3/)       |
 | [NEC Cloud IaaS](http://jpn.nec.com/cloud/service/platform_service/iaas.html)                                            |       |
 | NetApp StorageGRID                                                                                                       |       |
 | [NetApp® StorageGRID® Webscale](http://www.netapp.com/us/)                                                               |       |
