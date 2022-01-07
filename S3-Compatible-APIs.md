@@ -16,6 +16,8 @@
 
 ## APIs To Test
 
+Connector to test with: https://github.com/gaul/s3proxy
+
 | Service                                                                                                                  | Notes |
 |--------------------------------------------------------------------------------------------------------------------------|-------|
 | Apache CloudStack                                                                                                        |       |
