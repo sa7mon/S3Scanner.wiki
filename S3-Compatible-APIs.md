@@ -21,6 +21,7 @@ Connector to test with: https://github.com/gaul/s3proxy
 | Service                                                                                                                  | Notes |
 |--------------------------------------------------------------------------------------------------------------------------|-------|
 | Apache CloudStack                                                                                                        |       |
+| [Apache Hadoop Ozone](https://hadoop.apache.org/ozone/docs/0.3.0-alpha/s3.html)                                          |       | 
 | Backblaze B2                                                                                                             |       |
 | [Basho Technologies Riak CS](http://basho.com/riak-cloud-storage/)                                                       |       |
 | [BriteSky Cloud Storage](http://www.britesky.ca/managed-cloud-services/off-site-cloud-backup/)                           |       |
