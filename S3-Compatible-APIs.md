@@ -36,6 +36,7 @@ Connector to test with: https://github.com/gaul/s3proxy
 | [EMC ECS](http://www.emc.com/storage/ecs/index.htm)                                                                      |       |
 | Eucalyptus                                                                                                               |       |
 | [FlexVault: Cloud Object Storage](https://www.flexvault.de/eternus-cd/)                                                  |       |
+| [Garage](https://news.ycombinator.com/item?id=30256753) | |
 | [HDS Sapphire Lake](https://www.hds.com/)                                                                                |       |
 | [HGST ActiveScale](http://www.hgst.com/products/systems/activescale-system-content-platform.html)                        |       |
 | [Huawei Cloud OBS (Object Storage Service)](http://www.hwclouds.com/product/obs.html)                                    |       |
