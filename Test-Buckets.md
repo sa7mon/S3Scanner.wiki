@@ -18,19 +18,6 @@
 		<td>FULL_CONTROL</td>
 	</tr>
         <tr>
-		<td>s3scanner-auth</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>X</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-	</tr>
-        <tr>
 		<td>s3scanner-auth-read</td>
 		<td></td>
 		<td></td>
