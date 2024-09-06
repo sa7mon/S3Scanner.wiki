@@ -18,7 +18,7 @@
 		<td>FULL_CONTROL</td>
 	</tr>
         <tr>
-		<td>s3scanner-auth-read</td>
+		<td>s3scanner-auth-read*</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -31,7 +31,7 @@
 		<td></td>
 	</tr>
         <tr>
-		<td>s3scanner-auth-read-acl</td>
+		<td>s3scanner-auth-read-acl*</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -44,7 +44,7 @@
 		<td></td>
 	</tr>
 	<tr>
-		<td>s3scanner-bucketsize</td>
+		<td>s3scanner-bucketsize*</td>
 		<td>X</td>
 		<td></td>
 		<td></td>
